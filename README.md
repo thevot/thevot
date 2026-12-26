@@ -19,7 +19,7 @@
 
 I'm **Nicola Selenu**, known online for open-source and independent software as **theVot**.
 
-I bring **20+ years** across **email deliverability, email authentication (`SPF`, `DKIM`, `DMARC`), cyber security, and Trust &amp; Safety Management (incl. Google)**, and I'm an active member of **M3AAWG** and **CSA** (see [nicolaselenu.com](https://nicolaselenu.com) and [deliverability.email](https://deliverability.email)). **theVot** is my engineering lab where I build **free web tools**, **open-source software**, and practical **Cyber Security &amp; Flipper Zero** guides.
+I bring **20+ years** across **email deliverability, email authentication (`SPF`, `DKIM`, `DMARC`), cyber security, and Trust &amp; Safety Management (incl. Google)**, and I'm an active member of **M3AAWG** and **CSA** (see [nicolaselenu.com](https://nicolaselenu.com) and [topdeliverability.com](https://topdeliverability.com)). **theVot** is my engineering lab where I build **free web tools**, **open-source software**, and practical **Cyber Security &amp; Flipper Zero** guides.
 
 > **The thread across everything I build:** taking complex systems apart, finding their blind spots, and turning them into useful tools and clear explanations.
 
@@ -63,10 +63,11 @@ I bring **20+ years** across **email deliverability, email authentication (`SPF`
 </p>
 
 - **[Forge99](https://github.com/thevot/Forge99)**: dual-licensed (`MIT / Apache-2.0`) 64-bit Rust (`wgpu`) 3D level editor and procedural arena suite for *Unreal Tournament '99*, with prebuilt releases for Windows, Linux, and macOS. *(Independent community-driven project, not affiliated with Epic Games.)*
+- **[grand-ietf-auto](https://github.com/thevot/grand-ietf-auto)** ([play live](https://thevot.github.io/grand-ietf-auto/)): `MIT`-licensed TypeScript/Phaser 2D arcade sandbox parodying *GTA 1* around Internet standards, IETF culture, and 16 authentic RFCs (`zero tracking, zero backend`).
 - **[strudel-engine](https://github.com/thevot/strudel-engine)**: the `AGPL-3.0-only` JavaScript audio engine powering StruDAW's Strudel-based live-coding workflow.
 - **[CBR2CBZ](https://github.com/thevot/CBR2CBZ)**: an `MIT`-licensed Windows batch converter for `.cbr` comic archives to `.cbz` with NAS-friendly processing.
 
-**More tools &amp; ecosystem:** [deliverability.email](https://deliverability.email) *(email audit &amp; troubleshooting suite)* · [mktg.tools](https://mktg.tools) *(free dev &amp; SEO utilities)* · [blog.nicolaselenu.com](https://blog.nicolaselenu.com) *(Italian tech blog &amp; Flipper Zero guide)* · [sele.nu](https://sele.nu) *(stand-up comedy showcase)*.
+**More tools &amp; ecosystem:** [topdeliverability.com](https://topdeliverability.com) *(deliverability guides &amp; training)* · [deliverability.email](https://deliverability.email) *(email audit suite, upcoming relaunch)* · [mktg.tools](https://mktg.tools) *(free dev &amp; SEO utilities)* · [blog.nicolaselenu.com](https://blog.nicolaselenu.com) *(Italian tech blog &amp; Flipper Zero guide)* · [sele.nu](https://sele.nu) *(stand-up comedy showcase)*.
 
 ## Speaking, videos & writing
 
